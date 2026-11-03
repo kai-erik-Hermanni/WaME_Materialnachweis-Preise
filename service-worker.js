@@ -1,4 +1,4 @@
-const CACHE='materialnachweis-preise-v1-87';
+const CACHE='materialnachweis-preise-v1-88';
 const ASSETS=['./','./index.html','./manifest.json','./preise.html'];
 self.addEventListener('install',event=>{
  self.skipWaiting();
